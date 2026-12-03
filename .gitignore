@@ -1,0 +1,13 @@
+# Dependencies (restore with `composer install`)
+/vendor/
+
+# Runtime data: database (contains API keys, SMTP password, client data), uploads, caches
+/data/*
+!/data/.htaccess
+
+# Local / editor / OS
+.env
+*.log
+.DS_Store
+.idea/
+.vscode/

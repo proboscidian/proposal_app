@@ -1,0 +1,13 @@
+Options -Indexes
+
+# Block direct access to PHP helper files starting with _
+<FilesMatch "^_">
+    Require all denied
+</FilesMatch>
+
+# Block XML-RPC
+<Files xmlrpc.php>
+    Order Deny,Allow
+    Deny from all
+    Require all denied
+</Files>
